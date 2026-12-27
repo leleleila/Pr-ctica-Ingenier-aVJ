@@ -5,6 +5,7 @@ using Videogame.GameObjects.Component;
 using Videogame.GameObjects.Monolithic;
 
 using Player = Videogame.GameObjects.Component.Player;
+using ObjectPool = Videogame.GameObjects.Bullets.ObjectPool;
 
 namespace GameLoop;
 
@@ -17,6 +18,7 @@ public class FixedGameLoop
     private int _mazeScreenHeight;
     
     private Player player;
+    private ObjectPool objectPool;
     
     public void Run()
     {
@@ -61,8 +63,10 @@ public class FixedGameLoop
             "Gameloop");
         
         Raylib.SetTargetFPS(FPS);
-
-        player = new Player(Maze.GetTileCenter(5, 9), new Vector2(1, 0), 60, this);
+        
+        objectPool = new ObjectPool();
+        player = new Player(Maze.GetTileCenter(5, 9), new Vector2(1, 0), 60, this, objectPool);
+        
     }
 
     private void ReadInput()
@@ -74,11 +78,14 @@ public class FixedGameLoop
     private void Update(float deltaTime)
     {
         player.Update(deltaTime);
+        objectPool.Update(deltaTime);
+        
     }
 
     private void FixedUpdate(float fixedDeltaTime)
     {
         player.FixedUpdate(fixedDeltaTime);
+
     }
 
     private void Render()
@@ -95,6 +102,7 @@ public class FixedGameLoop
             
         // Render: draw player
         player.Render();
+        objectPool.Render();
 
         // Render: Title and FPS
         Raylib.DrawText("Hello NoGameloop!", 16, _mazeScreenHeight + 12, 20, Color.Yellow);

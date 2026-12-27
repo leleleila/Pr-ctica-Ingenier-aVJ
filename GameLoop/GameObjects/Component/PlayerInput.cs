@@ -19,6 +19,7 @@ public class PlayerInput : IInputComponent
     }
 
     public Vector2 InputDirection { get; set; }
+    public Vector2 FacingDirection { get; set; }
 
     public void Input()
     {
@@ -29,9 +30,17 @@ public class PlayerInput : IInputComponent
         if (Raylib.IsKeyDown(KeyboardKey.A)) InputDirection -= new Vector2(1, 0);
         if (Raylib.IsKeyDown(KeyboardKey.D)) InputDirection += new Vector2(1, 0);
 
+        if (Raylib.IsKeyPressed(KeyboardKey.X))
+        {
+            Player.Shoot();
+        }
+
+
+
         if (InputDirection != Vector2.Zero)
         {
             InputDirection = Vector2.Normalize(InputDirection);
+            FacingDirection = Vector2.Normalize(InputDirection);
         }
     }
 }

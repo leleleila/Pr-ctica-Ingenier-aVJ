@@ -23,7 +23,7 @@ public static class Maze
         {
             throw new InvalidDataException("The maze must be rectangular and contain only '#' and spaces.");
         }
-
+        
         _tiles = tiles;
     }
 

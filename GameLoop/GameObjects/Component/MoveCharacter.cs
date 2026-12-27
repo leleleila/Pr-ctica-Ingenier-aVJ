@@ -8,14 +8,14 @@ using GameLoop.GameObjects;
 
 namespace Videogame.GameObjects.Component;
 
-public class MoveComponent : IMoveComponent
+public class MoveCharacter : IMoveComponent
 {
     public Vector2 Position { get; set; }
     public float Speed { get; set; }
     public Vector2 Direction { get; set; }
     public ACharacterObject Player;
 
-    public MoveComponent(Vector2 position, float speed, ACharacterObject player)
+    public MoveCharacter(Vector2 position, float speed, ACharacterObject player)
     {
         Player = player;
         Position = position;

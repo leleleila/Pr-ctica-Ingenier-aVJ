@@ -10,6 +10,7 @@ namespace Videogame.GameObjects.Component;
 public interface IInputComponent
 {
     public Vector2 InputDirection { get; set; }
+    public Vector2 FacingDirection { get; set; }
 
     void Input();
 }

@@ -48,3 +48,4 @@ C:\Users\Usuario\Downloads\IdVProject\IDV-2026-2027_ObjectPool\GameLoop\obj\Debu
 C:\Users\Usuario\Downloads\IdVProject\IDV-2026-2027_ObjectPool\GameLoop\obj\Debug\net9.0\Videogame.pdb
 C:\Users\Usuario\Downloads\IdVProject\IDV-2026-2027_ObjectPool\GameLoop\obj\Debug\net9.0\Videogame.genruntimeconfig.cache
 C:\Users\Usuario\Downloads\IdVProject\IDV-2026-2027_ObjectPool\GameLoop\obj\Debug\net9.0\ref\Videogame.dll
+C:\Users\Usuario\Downloads\IdVProject\IDV-2026-2027_ObjectPool\GameLoop\obj\Debug\net9.0\Videogame.sourcelink.json
