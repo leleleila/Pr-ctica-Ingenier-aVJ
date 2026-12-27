@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\component\\movecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\component\\movecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\component\\iinputcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\component\\iinputcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\component\\acharacterobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\component\\acharacterobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\fixedgameloop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\fixedgameloop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\component\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\component\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\component\\playerinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\component\\playerinput.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\component\\renderplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\component\\renderplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\monolithic\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\monolithic\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\component\\irendercomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\component\\irendercomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|c:\\users\\usuario\\downloads\\idvproject\\idv-2026-2027_objectpool\\gameloop\\gameobjects\\component\\imovecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{024224D4-06C6-400E-850A-F3406B85B6D2}|GameLoop\\Videogame.csproj|solutionrelative:gameloop\\gameobjects\\component\\imovecomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ACharacterObject.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\ACharacterObject.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Component\\ACharacterObject.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\ACharacterObject.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Component\\ACharacterObject.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAEwB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T12:26:30.029Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IInputComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\IInputComponent.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Component\\IInputComponent.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\IInputComponent.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Component\\IInputComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T12:24:27.541Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MoveComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\MoveComponent.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Component\\MoveComponent.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\MoveComponent.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Component\\MoveComponent.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwB8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:11:50.463Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FixedGameLoop.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\FixedGameLoop.cs",
+              "RelativeDocumentMoniker": "GameLoop\\FixedGameLoop.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\FixedGameLoop.cs",
+              "RelativeToolTip": "GameLoop\\FixedGameLoop.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwFAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:31:46.899Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\Player.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Component\\Player.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\Player.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Component\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T16:28:36.316Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Monolithic\\Player.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Monolithic\\Player.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Monolithic\\Player.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Monolithic\\Player.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAADwvywAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T10:18:49.465Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerInput.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\PlayerInput.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Component\\PlayerInput.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\PlayerInput.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Component\\PlayerInput.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T12:57:14.168Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RenderPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\RenderPlayer.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Component\\RenderPlayer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\RenderPlayer.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Component\\RenderPlayer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T12:50:15.425Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IRenderComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\IRenderComponent.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Component\\IRenderComponent.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\IRenderComponent.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Component\\IRenderComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T12:26:12.317Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IMoveComponent.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\IMoveComponent.cs",
+              "RelativeDocumentMoniker": "GameLoop\\GameObjects\\Component\\IMoveComponent.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\GameObjects\\Component\\IMoveComponent.cs",
+              "RelativeToolTip": "GameLoop\\GameObjects\\Component\\IMoveComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-27T12:25:16.982Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

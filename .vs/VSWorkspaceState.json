@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\GameLoop",
+    "\\GameLoop\\GameObjects",
+    "\\GameLoop\\GameObjects\\Component",
+    "\\GameLoop\\obj"
+  ],
+  "SelectedNode": "\\GameLoop\\GameObjects\\Component\\PlayerInput.cs",
+  "PreviewInSolutionExplorer": false
+}
