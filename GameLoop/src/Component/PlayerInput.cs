@@ -16,6 +16,7 @@ public class PlayerInput : IInputComponent
     {
         Player = player;
         InputDirection = direction;
+        FacingDirection = direction;
     }
 
     public Vector2 InputDirection { get; set; }

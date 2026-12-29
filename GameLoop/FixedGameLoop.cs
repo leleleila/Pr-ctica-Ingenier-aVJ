@@ -19,6 +19,8 @@ public class FixedGameLoop
     
     private Player player;
     private ObjectPool objectPool;
+
+    private Camera2D camera;
     
     public void Run()
     {
@@ -57,15 +59,18 @@ public class FixedGameLoop
         _mazeScreenWidth = (int)(Maze.Columns * Maze.TileSize * Maze.RenderScale);
         _mazeScreenHeight = (int)(Maze.Rows * Maze.TileSize * Maze.RenderScale);
         
-        Raylib.InitWindow(
-            _mazeScreenWidth - 1, 
-            _mazeScreenHeight + 48, 
-            "Gameloop");
-        
         Raylib.SetTargetFPS(FPS);
         
         objectPool = new ObjectPool();
         player = new Player(Maze.GetTileCenter(5, 9), new Vector2(1, 0), 60, this, objectPool);
+
+        camera = new Camera2D
+        {
+            Target = player.MoveComponent.Position,
+            Offset = new Vector2(Raylib.GetScreenWidth() / 2f, Raylib.GetScreenHeight() / 2f),
+            Rotation = 0,
+            Zoom = 1
+        };
         
     }
 
@@ -79,7 +84,6 @@ public class FixedGameLoop
     {
         player.Update(deltaTime);
         objectPool.Update(deltaTime);
-        
     }
 
     private void FixedUpdate(float fixedDeltaTime)
@@ -90,37 +94,31 @@ public class FixedGameLoop
 
     private void Render()
     {
+        Vector2 playerScreenPos = Maze.ToScreen(player.MoveComponent.Position);
+
+        camera.Target = playerScreenPos;
+        camera.Offset = new Vector2(Raylib.GetScreenWidth() / 2, Raylib.GetScreenHeight() / 2);
+
         // Render
         Raylib.BeginDrawing();
             
         // Rener: clean background
         Raylib.ClearBackground(Color.Black);
-            
+
         // Render: draw maze
+        Raylib.BeginMode2D(camera);
+
         Maze.DrawVirtualWalls(); 
         Maze.DrawMazeTiles();
-            
-        // Render: draw player
         player.Render();
         objectPool.Render();
 
-        // Render: Title and FPS
-        Raylib.DrawText("Hello NoGameloop!", 16, _mazeScreenHeight + 12, 20, Color.Yellow);
-        RenderFpsCounter();
+        Raylib.EndMode2D();
+
+       
             
         Raylib.EndDrawing();
     }
     
-    private void RenderFpsCounter()
-    {
-        const int fpsFontSize = 20;
-        const int fpsMargin = 10;
-
-        string fpsText = $"FPS: {Raylib.GetFPS()}";
-        int textWidth = Raylib.MeasureText(fpsText, fpsFontSize);
-        
-        int x = Raylib.GetScreenWidth() - textWidth - fpsMargin;
-        int y = _mazeScreenHeight + 12;
-        Raylib.DrawText(fpsText, x, y, fpsFontSize, Color.Green);
-    }
+    
 }
