@@ -35,8 +35,8 @@ public class MenuManager : IContext<AMenuState>
     public void Init()
     {
         Raylib.InitWindow(
-            400,
-            400,
+            1000,
+            800,
             "Gameloop");
 
         SetState(new MainMenuState(this));

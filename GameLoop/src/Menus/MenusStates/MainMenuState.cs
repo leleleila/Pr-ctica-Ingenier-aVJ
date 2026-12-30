@@ -17,9 +17,19 @@ public class MainMenuState : AMenuState, IContext<AMenuState>
 
     public override void Enter()
     {
-        if (mainMenu.Run())
+        switch(mainMenu.Run())
         {
-            Menu.SetState(new GameState(Menu));
+            case 1:
+                Menu.SetState(new GameState(Menu));
+                break;
+            case 2:
+                Menu.SetState(new CreditsState(Menu));
+                break;
+            case 3:
+                Menu.SetState(new SettingsState(Menu)); 
+                break;
+            default:
+                break;
         }
     }
 

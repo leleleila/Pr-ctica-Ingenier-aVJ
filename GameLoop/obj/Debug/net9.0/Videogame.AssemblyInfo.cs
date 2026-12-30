@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Videogame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3d307a693cf76243f29f80308781706cb025d93a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0bd4f296260a40c2f49986b2bc8aa8ebad5c3110")]
 [assembly: System.Reflection.AssemblyProductAttribute("Videogame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Videogame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
