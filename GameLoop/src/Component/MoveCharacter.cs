@@ -13,18 +13,18 @@ public class MoveCharacter : IMoveComponent
     public Vector2 Position { get; set; }
     public float Speed { get; set; }
     public Vector2 Direction { get; set; }
-    public ACharacterObject Player;
+    public ACharacterObject Character;
 
-    public MoveCharacter(Vector2 position, float speed, ACharacterObject player)
+    public MoveCharacter(Vector2 position, float speed, ACharacterObject character)
     {
-        Player = player;
+        Character = character;
         Position = position;
         Speed = speed;
     }
 
     public void Move(float deltaTime)
     {
-        Direction = Player.InputComponent.InputDirection;
+        Direction = Character.InputComponent.InputDirection;
 
         
 

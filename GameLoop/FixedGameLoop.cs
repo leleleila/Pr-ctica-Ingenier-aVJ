@@ -1,11 +1,11 @@
 ﻿using System.Numerics;
 using GameLoop.GameObjects;
 using Raylib_cs;
-using Videogame.GameObjects.Component;
 using Videogame.GameObjects.Monolithic;
 
-using Player = Videogame.GameObjects.Component.Player;
+using Player = Videogame.src.Component.Player.Player;
 using ObjectPool = Videogame.GameObjects.Bullets.ObjectPool;
+using System.Diagnostics;
 
 namespace GameLoop;
 
@@ -17,11 +17,14 @@ public class FixedGameLoop
     private int _mazeScreenWidth;
     private int _mazeScreenHeight;
     
-    private Player player;
+    public Player player;
     private ObjectPool objectPool;
 
     private Camera2D camera;
-    
+
+    public bool paused { get; set; }
+    public event Action? Exit;
+
     public void Run()
     {
         Init();
@@ -64,6 +67,8 @@ public class FixedGameLoop
         objectPool = new ObjectPool();
         player = new Player(Maze.GetTileCenter(5, 9), new Vector2(1, 0), 60, this, objectPool);
 
+        paused = false;
+
         camera = new Camera2D
         {
             Target = player.MoveComponent.Position,
@@ -82,12 +87,14 @@ public class FixedGameLoop
 
     private void Update(float deltaTime)
     {
+        if(paused) return;
         player.Update(deltaTime);
         objectPool.Update(deltaTime);
     }
 
     private void FixedUpdate(float fixedDeltaTime)
     {
+        if (paused) return;
         player.FixedUpdate(fixedDeltaTime);
 
     }
@@ -115,8 +122,78 @@ public class FixedGameLoop
 
         Raylib.EndMode2D();
 
-       
+        Color pauseMenuColor = new Color(0,0,0,150);
+
+        if (paused)
+        {
+            float screenWidth = Raylib.GetScreenWidth();
+            float screenHeight = Raylib.GetScreenHeight();
             
+            Raylib.DrawRectangle(0, 0, 1000, 1000, pauseMenuColor);
+
+
+            //Back boton
+            float buttonWidth = screenWidth / 3f;
+            float buttonHeight = screenHeight / 10f;
+            Rectangle startButton = new(
+                (screenWidth - buttonWidth) / 2f,
+                screenHeight * 2 / 4f,
+                buttonWidth,
+                buttonHeight
+            );
+
+            Vector2 mousePos = Raylib.GetMousePosition();
+            bool isHovered = Raylib.CheckCollisionPointRec(mousePos, startButton);
+            bool isClicked = isHovered && Raylib.IsMouseButtonReleased(MouseButton.Left);
+            bool isSubmittedByKey = Raylib.IsKeyPressed(KeyboardKey.Enter) || Raylib.IsKeyPressed(KeyboardKey.Space);
+
+            if (isClicked || isSubmittedByKey)
+            {
+                paused = false;
+            }
+
+            Color buttonColor = isHovered ? new Color(65, 105, 225, 255) : new Color(40, 44, 52, 255);
+            Color borderColor = isHovered ? Color.Yellow : Color.RayWhite;
+
+            Raylib.DrawRectangleRec(startButton, buttonColor);
+            Raylib.DrawRectangleLinesEx(startButton, 2f, borderColor);
+
+            const int labelFontSize = 28;
+            int labelWidth = Raylib.MeasureText("Back", labelFontSize);
+            int labelX = (int)(startButton.X + (startButton.Width - labelWidth) / 2f);
+            int labelY = (int)(startButton.Y + (startButton.Height - labelFontSize) / 2f);
+            Raylib.DrawText("Back", labelX, labelY, labelFontSize, Color.RayWhite);
+            
+            //Quit boton
+            Rectangle quitButton = new(
+                (screenWidth - buttonWidth) / 2f,
+                screenHeight * 3 / 4f,
+                buttonWidth,
+                buttonHeight
+            );
+
+            isHovered = Raylib.CheckCollisionPointRec(mousePos, quitButton);
+            isClicked = isHovered && Raylib.IsMouseButtonReleased(MouseButton.Left);
+            isSubmittedByKey = Raylib.IsKeyPressed(KeyboardKey.Enter) || Raylib.IsKeyPressed(KeyboardKey.Space);
+
+            if (isClicked || isSubmittedByKey)
+            {
+                Exit?.Invoke();
+            }
+
+            buttonColor = isHovered ? new Color(65, 105, 225, 255) : new Color(40, 44, 52, 255);
+            borderColor = isHovered ? Color.Yellow : Color.RayWhite;
+
+            Raylib.DrawRectangleRec(quitButton, buttonColor);
+            Raylib.DrawRectangleLinesEx(quitButton, 2f, borderColor);
+
+            labelWidth = Raylib.MeasureText("Quit", labelFontSize);
+            labelX = (int)(quitButton.X + (quitButton.Width - labelWidth) / 2f);
+            labelY = (int)(quitButton.Y + (quitButton.Height - labelFontSize) / 2f);
+            Raylib.DrawText("Quit", labelX, labelY, labelFontSize, Color.RayWhite);
+
+        }
+
         Raylib.EndDrawing();
     }
     

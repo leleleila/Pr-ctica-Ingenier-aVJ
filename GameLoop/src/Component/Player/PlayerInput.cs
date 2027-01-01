@@ -5,8 +5,9 @@ using System.Numerics;
 using System.Text;
 using System.Threading.Tasks;
 using Raylib_cs;
+using Videogame.GameObjects.Component;
 
-namespace Videogame.GameObjects.Component;
+namespace Videogame.src.Component.Player;
 
 public class PlayerInput : IInputComponent
 {
@@ -30,6 +31,8 @@ public class PlayerInput : IInputComponent
         if (Raylib.IsKeyDown(KeyboardKey.S)) InputDirection += new Vector2(0, 1);
         if (Raylib.IsKeyDown(KeyboardKey.A)) InputDirection -= new Vector2(1, 0);
         if (Raylib.IsKeyDown(KeyboardKey.D)) InputDirection += new Vector2(1, 0);
+        
+        if (Raylib.IsKeyPressed(KeyboardKey.P)) Player.Parent.paused = !Player.Parent.paused;
 
         if (Raylib.IsKeyPressed(KeyboardKey.X))
         {

@@ -14,6 +14,7 @@ public class GameState : AMenuState, IContext<AMenuState>
 
     public GameState(MenuManager menu) : base(menu)
     {
+        game.Exit += BackMenu;
     }
 
     public override void Enter()
@@ -36,5 +37,10 @@ public class GameState : AMenuState, IContext<AMenuState>
 
     public override void Update(float deltaTime)
     {
+    }
+
+    public void BackMenu()
+    {
+        SetState(new MainMenuState(Menu));
     }
 }

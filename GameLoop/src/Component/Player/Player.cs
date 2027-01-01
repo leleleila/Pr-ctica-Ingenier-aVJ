@@ -6,8 +6,9 @@ using System.Text;
 using System.Threading.Tasks;
 using GameLoop;
 using Videogame.GameObjects.Bullets;
+using Videogame.GameObjects.Component;
 
-namespace Videogame.GameObjects.Component;
+namespace Videogame.src.Component.Player;
 
 public class Player : ACharacterObject
 {

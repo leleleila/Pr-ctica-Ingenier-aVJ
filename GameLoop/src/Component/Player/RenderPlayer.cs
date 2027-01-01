@@ -6,9 +6,10 @@ using System.Text;
 using System.Threading.Tasks;
 using GameLoop.GameObjects;
 using Raylib_cs;
+using Videogame.GameObjects.Component;
 using Videogame.GameObjects.Monolithic;
 
-namespace Videogame.GameObjects.Component;
+namespace Videogame.src.Component.Player;
 
 
 
