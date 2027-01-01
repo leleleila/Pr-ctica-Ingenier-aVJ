@@ -12,7 +12,10 @@
     </ItemGroup>
 
     <ItemGroup>
-      <None Update="Assets\debug_maze.txt">
+      <None Update="Assets\cubicmap_atlas.png">
+        <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      </None>
+      <None Update="Assets\map.png">
         <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
       </None>
     </ItemGroup>

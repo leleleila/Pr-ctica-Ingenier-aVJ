@@ -1,141 +1,41 @@
-﻿using System.Numerics;
-using Raylib_cs;
+﻿using Raylib_cs;
+using System.Numerics;
 
 namespace GameLoop.GameObjects;
 
 public static class Maze
 {
-    public const int TileSize = 8;
-    public static float RenderScale => 4.0f;
+    private static readonly string mapImagePath = Path.Combine(AppContext.BaseDirectory, "Assets", "map.png");
+    private static readonly string mapTexturePath = Path.Combine(AppContext.BaseDirectory, "Assets", "cubicmap_atlas.png");
+    private static readonly Vector3 mapPosition = new(0.0f, 0.0f, 0.0f);
 
-    private static string[] _tiles = Array.Empty<string>();
+    private static Model mapModel;
+    private static Texture2D textureCubicMap;
+    private static Texture2D textureAtlas;
 
-    public static int Columns => _tiles.Length == 0 ? 0 : _tiles[0].Length;
-    public static int Rows => _tiles.Length;
-
-    public static void Load(string path)
+    public static void Init()
     {
-        string[] tiles = File.ReadAllLines(path);
+        Image mapImage = Raylib.LoadImage(mapImagePath); // Cargamos la imagen del mapa 
+        textureCubicMap = Raylib.LoadTextureFromImage(mapImage); // Se convierte la imagen a textura para display
+        Mesh mapMesh = Raylib.GenMeshCubicmap(mapImage, Vector3.One); // Generamos el mapa a partir de la imagen
+        Raylib.UnloadImage(mapImage); // Limpiamos
+        mapModel = Raylib.LoadModelFromMesh(mapMesh);
 
-        if (tiles.Length == 0 || tiles[0].Length == 0 ||
-            tiles.Any(row => row.Length != tiles[0].Length ||
-                             row.Any(tile => tile != '#' && tile != ' ')))
-        {
-            throw new InvalidDataException("The maze must be rectangular and contain only '#' and spaces.");
-        }
-        
-        _tiles = tiles;
+        textureAtlas = Raylib.LoadTexture(mapTexturePath); // Cargamos la textura del mapa
+        Raylib.SetMaterialTexture(ref mapModel, 0, MaterialMapIndex.Diffuse, ref textureAtlas); // Definimos la textura difusa
     }
 
-    public static (int, int) GetTile(Vector2 position)
+    public static void DrawMap(Camera3D cam)
     {
-        return (
-            (int)(position.X / TileSize),
-            (int)(position.Y / TileSize)
-        );
+        Raylib.BeginMode3D(cam);
+        Raylib.DrawModel(mapModel, mapPosition, 1.0f, Color.White); //Se dibuja el mapa
+        Raylib.EndMode3D();
     }
 
-    public static bool IsWalkable(int x, int y)
+    public static void Unload()
     {
-        return x >= 0 && x < Columns && y >= 0 && y < Rows && _tiles[y][x] == ' ';
-    }
-
-    public static bool IsWall(int x, int y)
-    {
-        return x >= 0 && x < Columns && y >= 0 && y < Rows && _tiles[y][x] == '#';
-    }
-
-    public static Vector2 GetTileCenter(int x, int y)
-    {
-        return new Vector2(
-            x * TileSize + TileSize * 0.5f - 1, 
-            y * TileSize + TileSize * 0.5f - 1
-        );
-    }
-
-    public static Vector2 GetTileCenter(Vector2 position)
-    {
-        (int x, int y) = GetTile(position);
-        return GetTileCenter(x, y);
-    }
-
-    public static Vector2 ToScreen(Vector2 position)
-    {
-        return position * RenderScale;    
-    }
-
-    public static void DrawMazeTiles()
-    {
-        for (int x = 0; x <= Columns; x++)
-        {
-            int sx = (int)(x * TileSize * RenderScale);
-            int height = (int)(Rows * TileSize * RenderScale);
-            Raylib.DrawLine(sx, 0, sx, height, Color.DarkGray);
-        }
-
-        for (int y = 0; y <= Rows; y++)
-        {
-            int sy = (int)(y * TileSize * RenderScale);
-            int width = (int)(Columns * TileSize * RenderScale);
-            Raylib.DrawLine(0, sy, width, sy, Color.DarkGray);
-        }
-    }
-
-    public static void DrawSingleTile(Vector2 position, Color color)
-    {   
-        (int x, int y) = GetTile(position); 
-
-        Raylib.DrawRectangle(
-            (int)(x * TileSize * RenderScale),  
-            (int)(y * TileSize * RenderScale), 
-            (int)(TileSize * RenderScale), 
-            (int)(TileSize * RenderScale), 
-            color);
-    }
-
-    public static void DrawVirtualWalls()
-    {
-        for (int y = 0; y < Rows; y++)
-        {
-            for (int x = 0; x < Columns; x++)
-            {
-                if (!IsWall(x, y))
-                {
-                    continue;
-                }
-
-                Vector2 center = GetTileCenter(x, y);
-                bool rightWall = IsWall(x + 1, y);
-                bool bottomWall = IsWall(x, y + 1);
-
-                // Fill between four wall centers, leaving half-tile margins beside paths.
-                if (rightWall && bottomWall && IsWall(x + 1, y + 1))
-                {
-                    Raylib.DrawRectangle(
-                        (int)(center.X * RenderScale), 
-                        (int)(center.Y * RenderScale), 
-                        (int)(TileSize * RenderScale), 
-                        (int)(TileSize * RenderScale), 
-                        Color.Blue);
-                }
-
-                // Connections also draw the map's single-tile-thick outer boundary.
-                if (rightWall)
-                {
-                    Raylib.DrawLineV(
-                        center * RenderScale, 
-                        GetTileCenter(x + 1, y) * RenderScale, 
-                        Color.Blue);
-                }
-
-                if (bottomWall)
-                {
-                    Raylib.DrawLineV(
-                        center * RenderScale, 
-                        GetTileCenter(x, y + 1) * RenderScale, 
-                        Color.Blue);
-                }
-            }
-        }
+        if (textureAtlas.Id != 0) Raylib.UnloadTexture(textureAtlas);
+        if (textureCubicMap.Id != 0) Raylib.UnloadTexture(textureCubicMap);
+        Raylib.UnloadModel(mapModel);
     }
 }

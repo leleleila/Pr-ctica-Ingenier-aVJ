@@ -1,12 +1,22 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace Videogame.src.Menus.MenusStates;
 
-namespace Videogame.src.Menus.MenusStates
+public class PauseState(MenuManager menu) : AMenuState(menu)
 {
-    internal class PauseState
+    private readonly PauseMenu pauseMenu = new();
+
+    public override void Enter()
+    {
+        if (pauseMenu.Show())
+        {
+            Menu.SetState(new MainMenuState(Menu));
+        }
+    }
+
+    public override void Exit()
+    {
+    }
+
+    public override void Update(float deltaTime)
     {
     }
 }

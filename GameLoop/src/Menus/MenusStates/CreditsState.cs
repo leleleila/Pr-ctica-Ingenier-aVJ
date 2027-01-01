@@ -1,19 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace Videogame.src.Menus.MenusStates;
 
-namespace Videogame.src.Menus.MenusStates;
-
-public class CreditsState : AMenuState, IContext<AMenuState>
+public class CreditsState(MenuManager menu) : AMenuState(menu)
 {
-    private AMenuState _currentState;
-    private CreditsMenu creditsMenu = new CreditsMenu();
-
-    public CreditsState(MenuManager menu) : base(menu)
-    {
-    }
+    private CreditsMenu creditsMenu = new();
 
     public override void Enter()
     {
@@ -25,15 +14,6 @@ public class CreditsState : AMenuState, IContext<AMenuState>
 
     public override void Exit()
     {
-        _currentState?.Exit();
-        _currentState = null;
-    }
-
-    public void SetState(AMenuState nextState)
-    {
-        _currentState?.Exit();
-        _currentState = nextState;
-        _currentState.Enter();
     }
 
     public override void Update(float deltaTime)

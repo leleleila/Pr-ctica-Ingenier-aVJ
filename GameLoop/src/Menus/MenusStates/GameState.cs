@@ -1,16 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using GameLoop;
+﻿using GameLoop;
 
 namespace Videogame.src.Menus.MenusStates;
 
-public class GameState : AMenuState, IContext<AMenuState>
+public class GameState : AMenuState
 {
-    private AMenuState _currentState;
-    private FixedGameLoop game = new FixedGameLoop();
+    private FixedGameLoop game = new();
 
     public GameState(MenuManager menu) : base(menu)
     {
@@ -24,16 +18,8 @@ public class GameState : AMenuState, IContext<AMenuState>
 
     public override void Exit()
     {
-        _currentState?.Exit();
-        _currentState = null;
     }
 
-    public void SetState(AMenuState nextState)
-    {
-        _currentState?.Exit();
-        _currentState = nextState;
-        _currentState.Enter();
-    }
 
     public override void Update(float deltaTime)
     {
@@ -41,6 +27,6 @@ public class GameState : AMenuState, IContext<AMenuState>
 
     public void BackMenu()
     {
-        SetState(new MainMenuState(Menu));
+        Menu.SetState(new MainMenuState(Menu));
     }
 }

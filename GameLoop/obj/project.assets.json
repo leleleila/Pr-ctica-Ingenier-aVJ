@@ -78,19 +78,19 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Usuario\\.nuget\\packages\\": {}
+    "C:\\Users\\Yago\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\Videogame.csproj",
+      "projectUniqueName": "C:\\Users\\Yago\\CodeProjects\\Pr-ctica-Ingenier-aVJ\\GameLoop\\Videogame.csproj",
       "projectName": "Videogame",
-      "projectPath": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\Videogame.csproj",
-      "packagesPath": "C:\\Users\\Usuario\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Usuario\\Downloads\\IdVProject\\IDV-2026-2027_ObjectPool\\GameLoop\\obj\\",
+      "projectPath": "C:\\Users\\Yago\\CodeProjects\\Pr-ctica-Ingenier-aVJ\\GameLoop\\Videogame.csproj",
+      "packagesPath": "C:\\Users\\Yago\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Yago\\CodeProjects\\Pr-ctica-Ingenier-aVJ\\GameLoop\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Usuario\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Yago\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -117,7 +117,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "11.0.100"
+      "SdkAnalysisLevel": "10.0.400"
     },
     "frameworks": {
       "net9.0": {
@@ -163,7 +163,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.405/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

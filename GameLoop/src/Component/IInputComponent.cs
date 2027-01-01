@@ -1,16 +1,11 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Numerics;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Numerics;
 
-namespace Videogame.GameObjects.Component;
+namespace Videogame.src.Component;
 
 public interface IInputComponent
 {
-    public Vector2 InputDirection { get; set; }
-    public Vector2 FacingDirection { get; set; }
+    public Vector3 InputDirection { get; set; }
+    public Vector3 FacingDirection { get; set; }
 
     void Input();
 }

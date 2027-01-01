@@ -1,35 +1,22 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using GameLoop;
-using Raylib_cs;
+﻿using Raylib_cs;
 using Videogame.src.Menus.MenusStates;
 
 namespace Videogame.src.Menus;
 
-public class MenuManager : IContext<AMenuState>
+public class MenuManager
 {
     private AMenuState _currentState;
 
-    private FixedGameLoop _gameLoop = new FixedGameLoop();
-    private MainMenu mainMenu = new MainMenu();
-
+    public MenuManager()
+    {
+        _currentState = new MainMenuState(this);
+    }
 
     public void SetState(AMenuState nextState)
     {
         _currentState?.Exit();
         _currentState = nextState;
-        _currentState.Enter();
-    }
-
-    public void Run()
-    {
-        Init();
-
-        
-
+        _currentState?.Enter();
     }
 
     public void Init()
@@ -37,8 +24,10 @@ public class MenuManager : IContext<AMenuState>
         Raylib.InitWindow(
             1000,
             800,
-            "Gameloop");
+            "Gameloop"
+        );
 
-        SetState(new MainMenuState(this));
+        SetState(_currentState);
     }
+
 }

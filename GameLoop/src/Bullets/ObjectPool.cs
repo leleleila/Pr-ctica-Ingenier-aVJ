@@ -1,11 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Numerics;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace Videogame.GameObjects.Bullets;
+﻿namespace Videogame.src.Bullets;
 
 public class ObjectPool : IObjectPool
 {
@@ -26,7 +19,7 @@ public class ObjectPool : IObjectPool
     }
 
 
-    public IPooleableObject get()
+    public IPooleableObject Get()
     {
         Console.WriteLine(_bullets.Count);
 
@@ -46,7 +39,7 @@ public class ObjectPool : IObjectPool
         return extraBullet;
     }
 
-    public void release(IPooleableObject pooleableObject)
+    public void Release(IPooleableObject pooleableObject)
     {
         throw new NotImplementedException();
     }

@@ -1,19 +1,8 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿namespace Videogame.src.Menus.MenusStates;
 
-namespace Videogame.src.Menus.MenusStates;
-
-public abstract class AMenuState : IState
+public abstract class AMenuState(MenuManager menu) : IState
 {
-    protected MenuManager Menu { get; }
-
-    protected AMenuState(MenuManager menu)
-    {
-        Menu = menu;
-    }
+    protected MenuManager Menu { get; } = menu;
 
     public abstract void Enter();
     public abstract void Exit();

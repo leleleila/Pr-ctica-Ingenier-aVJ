@@ -1,13 +1,6 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Numerics;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Numerics;
 using GameLoop;
-using Videogame.GameObjects.Bullets;
-using Videogame.GameObjects.Component;
-using Videogame.src.Component.Player;
+using Videogame.src.Bullets;
 
 namespace Videogame.src.Component.Enemy;
 

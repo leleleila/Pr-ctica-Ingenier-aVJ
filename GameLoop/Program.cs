@@ -1,14 +1,12 @@
-﻿namespace GameLoop;
+﻿namespace Videogame;
 
 using Videogame.src.Menus;
-using GameLoopImp = FixedGameLoop;
 
 class Program
 {
-    static void Main(string[] args)
+    static void Main(string[] _)
     {
-        MenuManager menuManager = new MenuManager();
-        menuManager.Run();
-
+        MenuManager menuManager = new();
+        menuManager.Init();
     }
 }

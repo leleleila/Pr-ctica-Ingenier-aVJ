@@ -1,23 +1,18 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Numerics;
-using System.Text;
-using System.Threading.Tasks;
-using Videogame.GameObjects.Bullets;
+﻿using System.Numerics;
+using Videogame.src.Bullets;
 
-namespace Videogame.GameObjects.Component;
+namespace Videogame.src.Component;
 
 public class ShootComponent : IShootComponent
 {
-    public Vector2 ShootDirection { get; set; }
-    public Vector2 Position { get; set; }
+    public Vector3 ShootDirection { get; set; }
+    public Vector3 Position { get; set; }
     public float Speed { get; set; }
 
     
     public ACharacterObject Player;
 
-    public ShootComponent(Vector2 direction, Vector2 position, float speed, ACharacterObject player)
+    public ShootComponent(Vector3 direction, Vector3 position, float speed, ACharacterObject player)
     {
         ShootDirection = direction;
         Position = position;
@@ -27,11 +22,11 @@ public class ShootComponent : IShootComponent
 
     public void Shoot()
     {
-        if (Player.Bullets.get() is not Bullet bullet) return;
+        if (Player.Bullets.Get() is not Bullet bullet) return;
 
         
-        Vector2 pos = Player.MoveComponent.Position;
-        Vector2 dir = Player.InputComponent.FacingDirection;
+        Vector3 pos = Player.MoveComponent.Position;
+        Vector3 dir = Player.InputComponent.FacingDirection;
 
 
         bullet.Initialize(pos, dir);

@@ -1,15 +1,10 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Numerics;
-using System.Text;
-using System.Threading.Tasks;
+﻿using System.Numerics;
 
-namespace Videogame.GameObjects.Component;
+namespace Videogame.src.Component;
 
 public interface IMoveComponent
 {
-    public Vector2 Position { get; set; }
+    public Vector3 Position { get; set; }
     public float Speed { get; set; }
 
     public void Move(float deltaTime);
